@@ -1,0 +1,4 @@
+<FilesMatch "^(config|instalar|migrar)\.php$">
+  Require all denied
+</FilesMatch>
+Options -Indexes

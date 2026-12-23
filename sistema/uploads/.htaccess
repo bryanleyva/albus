@@ -1,0 +1,4 @@
+<Files ~ "\.(php|phtml|phar)$">
+  Require all denied
+</Files>
+php_flag engine off

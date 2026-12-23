@@ -1,0 +1,27 @@
+# Solo se versiona el código: web/ y sistema/
+# Material con datos reales o pesado (queda solo en esta PC)
+/GRABACIONES_REUNION1/
+/documentos _albus/
+/diseño/
+/svg_imagenes/
+/procesos_bpmn/
+/videos/
+/ANALISIS_REUNION1.md
+*.zip
+*.sql.gz
+
+# Archivos subidos por usuarios (fotos de asistencia, conformidades)
+/sistema/uploads/*
+!/sistema/uploads/.htaccess
+
+# Respaldos y volcados de la base con datos reales
+/base_de_datos/
+*_respaldo*.sql
+respaldo_*.sql
+
+# Sistema / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
